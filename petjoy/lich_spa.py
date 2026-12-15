@@ -52,6 +52,13 @@ class LichSpa:
         if ma_thu_cung not in self.ds_spa:
             return False
         
+        vi_tri = self.ds_spa.index(ma_thu_cung)
+        self.ds_spa.pop(vi_tri)
+
+        self._lich_su.push(("huy", ma_thu_cung, vi_tri))
+        self._lam_lai = ArrayStack()
+
+        return True
 
     def hoan_tac(self):
         """Bỏ thao tác gần nhất, đưa danh sách về trạng thái trước thao tác đó, trả về mã thú cưng.

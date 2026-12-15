@@ -7,9 +7,29 @@ from hang_doi import LinkedQueue
 
 def test_roi_thu_cung_cuoi_hang():
     # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+
+    q.enqueue("PET01")
+    q.enqueue("PET02")
+    q.enqueue("PET03")
+
+    assert q.roi_hang("PET03") is True
+    assert q.to_list() == ["PET01", "PET02"]
+    assert q.size() == 2
+    assert q.tail.value == "PET02"
+    assert q.tail.next is None
 
 
 def test_roi_thu_cung_dau_hang():
     # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+
+    q.enqueue("PET01")
+    q.enqueue("PET02")
+    q.enqueue("PET03")
+
+    assert q.roi_hang("PET01") is True
+    assert q.to_list() == ["PET02", "PET03"]
+    assert q.size() == 2
+    assert q.head.value == "PET02"
+    assert q.peek() == "PET02"
