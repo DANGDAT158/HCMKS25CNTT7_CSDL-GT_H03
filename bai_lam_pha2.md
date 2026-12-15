@@ -5,7 +5,7 @@
 - **Lớp:**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:*https://chatgpt.com/share/6b20ac57-b170-83ec-a07d-c69e73e34f39*
 
 ## 4.6. Thú cưng rời hàng chờ
 
